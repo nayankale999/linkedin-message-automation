@@ -1,0 +1,21 @@
+# Secrets & credentials
+.env
+*.env
+!.env.example
+emailandlicampaign-*.json
+
+# Playwright browser profile (contains session cookies/auth state)
+.pw-user-data/
+
+# Archive of the scaffold directory
+linkedin_outreach_scaffold.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
